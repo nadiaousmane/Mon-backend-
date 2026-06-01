@@ -1,0 +1,25 @@
+{
+  "name": "mon-backend",
+  "version": "1.0.0",
+  "description": "TP N3 - API REST avec Express.js - INFOTEL IC3 ENSPM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "ENSPM - Yves Hermann",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nadiaousmane/Mon-backend-.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nadiaousmane/Mon-backend-/issues"
+  },
+  "homepage": "https://github.com/nadiaousmane/Mon-backend-#readme"
+}
